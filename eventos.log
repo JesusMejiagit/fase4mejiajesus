@@ -1,0 +1,46 @@
+2026-05-12 17:45:15,917 | INFO | INICIO_EJECUCION | Sistema Software FJ | Fase 4
+2026-05-12 17:45:15,917 | INFO | CLIENTE_REGISTRADO | Cliente=CLI-100 | Nombre=Mariana Torres
+2026-05-12 17:45:15,917 | INFO | PRUEBA_EXITOSA | Numero=1 | Descripcion=Registrar cliente valido Mariana Torres
+2026-05-12 17:45:15,917 | INFO | CLIENTE_REGISTRADO | Cliente=CLI-101 | Nombre=Jorge Ramirez
+2026-05-12 17:45:15,917 | INFO | PRUEBA_EXITOSA | Numero=2 | Descripcion=Registrar cliente valido Jorge Ramirez
+2026-05-12 17:45:15,917 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=3 | Descripcion=Intentar registrar cliente con documento invalido | Error=El documento solo debe contener numeros.
+2026-05-12 17:45:15,917 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=4 | Descripcion=Intentar registrar cliente con telefono invalido | Error=El telefono debe ser numerico y tener minimo 7 digitos.
+2026-05-12 17:45:15,917 | INFO | SERVICIO_REGISTRADO | Servicio=SER-200 | Nombre=Sala Empresarial Norte
+2026-05-12 17:45:15,917 | INFO | PRUEBA_EXITOSA | Numero=5 | Descripcion=Registrar servicio valido de sala
+2026-05-12 17:45:15,917 | INFO | SERVICIO_REGISTRADO | Servicio=SER-201 | Nombre=Alquiler Video Beam
+2026-05-12 17:45:15,917 | INFO | PRUEBA_EXITOSA | Numero=6 | Descripcion=Registrar servicio valido de equipo audiovisual
+2026-05-12 17:45:15,917 | INFO | SERVICIO_REGISTRADO | Servicio=SER-202 | Nombre=Consultoria En Redes
+2026-05-12 17:45:15,917 | INFO | PRUEBA_EXITOSA | Numero=7 | Descripcion=Registrar servicio valido de consultoria
+2026-05-12 17:45:15,918 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=8 | Descripcion=Intentar registrar servicio con tarifa cero | Error=La tarifa base debe ser mayor que cero.
+2026-05-12 17:45:15,918 | INFO | RESERVA_CREADA | Reserva=RES-300 | Cliente=CLI-100 | Servicio=SER-200
+2026-05-12 17:45:15,918 | INFO | RESERVA_ALMACENADA | Reserva=RES-300
+2026-05-12 17:45:15,918 | INFO | RESERVA_CONFIRMADA | Reserva=RES-300 | Estado=Confirmada
+2026-05-12 17:45:15,918 | INFO | CIERRE_CONFIRMACION | Reserva=RES-300 | Estado_actual=Confirmada
+2026-05-12 17:45:15,918 | INFO | PAGO_REALIZADO | Reserva=RES-300 | Total=271510.40
+2026-05-12 17:45:15,918 | INFO | CIERRE_LIQUIDACION | Reserva=RES-300 | Estado_actual=Pagada
+2026-05-12 17:45:15,918 | INFO | PRUEBA_EXITOSA | Numero=9 | Descripcion=Crear reserva confirmada y pagada
+2026-05-12 17:45:15,918 | INFO | RESERVA_CREADA | Reserva=RES-301 | Cliente=CLI-101 | Servicio=SER-202
+2026-05-12 17:45:15,918 | INFO | RESERVA_ALMACENADA | Reserva=RES-301
+2026-05-12 17:45:15,918 | ERROR | CONFIRMACION_RECHAZADA | Reserva=RES-301 | Motivo=La consultoria no puede superar 5 horas por sesion.
+2026-05-12 17:45:15,918 | INFO | CIERRE_CONFIRMACION | Reserva=RES-301 | Estado_actual=Creada
+2026-05-12 17:45:15,918 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=10 | Descripcion=Intentar reserva con duracion excesiva | Error=La reserva no se pudo confirmar por reglas del servicio.
+2026-05-12 17:45:15,918 | WARNING | SERVICIO_DESACTIVADO | Codigo=SER-201 | Servicio=Alquiler Video Beam
+2026-05-12 17:45:15,918 | INFO | RESERVA_CREADA | Reserva=RES-302 | Cliente=CLI-100 | Servicio=SER-201
+2026-05-12 17:45:15,918 | INFO | RESERVA_ALMACENADA | Reserva=RES-302
+2026-05-12 17:45:15,918 | ERROR | CONFIRMACION_RECHAZADA | Reserva=RES-302 | Motivo=El servicio se encuentra inactivo o no disponible.
+2026-05-12 17:45:15,918 | INFO | CIERRE_CONFIRMACION | Reserva=RES-302 | Estado_actual=Creada
+2026-05-12 17:45:15,918 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=11 | Descripcion=Intentar reserva con servicio inactivo | Error=La reserva no se pudo confirmar porque el servicio no esta disponible.
+2026-05-12 17:45:15,918 | INFO | RESERVA_CREADA | Reserva=RES-303 | Cliente=CLI-101 | Servicio=SER-200
+2026-05-12 17:45:15,918 | INFO | RESERVA_ALMACENADA | Reserva=RES-303
+2026-05-12 17:45:15,918 | ERROR | PAGO_NO_REALIZADO | Reserva=RES-303 | Motivo=La reserva debe estar confirmada antes de liquidar el pago.
+2026-05-12 17:45:15,918 | INFO | CIERRE_LIQUIDACION | Reserva=RES-303 | Estado_actual=Creada
+2026-05-12 17:45:15,918 | INFO | PRUEBA_EXITOSA | Numero=12 | Descripcion=Intentar pago sin confirmar reserva
+2026-05-12 17:45:15,918 | INFO | RESERVA_CREADA | Reserva=RES-304 | Cliente=CLI-101 | Servicio=SER-202
+2026-05-12 17:45:15,918 | INFO | RESERVA_ALMACENADA | Reserva=RES-304
+2026-05-12 17:45:15,918 | INFO | RESERVA_CONFIRMADA | Reserva=RES-304 | Estado=Confirmada
+2026-05-12 17:45:15,918 | INFO | CIERRE_CONFIRMACION | Reserva=RES-304 | Estado_actual=Confirmada
+2026-05-12 17:45:15,918 | WARNING | RESERVA_CANCELADA | Reserva=RES-304
+2026-05-12 17:45:15,918 | INFO | PRUEBA_EXITOSA | Numero=13 | Descripcion=Cancelar una reserva confirmada
+2026-05-12 17:45:15,918 | ERROR | BUSQUEDA_CLIENTE_FALLIDA | Posicion=20
+2026-05-12 17:45:15,918 | ERROR | PRUEBA_FALLIDA_CONTROLADA | Numero=14 | Descripcion=Buscar cliente inexistente para probar encadenamiento | Error=No existe un cliente registrado en la posicion solicitada.
+2026-05-12 17:45:15,918 | INFO | FIN_EJECUCION | Sistema Software FJ | Fase 4
