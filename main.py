@@ -1,8 +1,8 @@
 
 # FASE 4 - COMPONENTE PRACTICO
 # Proyecto: Gestion de clientes, servicios y reservas - Software FJ
-# Autor: 
-# Grupo: 213023_
+# Autor: JESUS DAVID MEJIA TORRES
+# Grupo: 213023_120
 
 
 
